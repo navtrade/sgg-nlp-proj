@@ -1,0 +1,62 @@
+# ========== Python 字节码 / 缓存 ==========
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ========== 虚拟环境 ==========
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# ========== 打包 / 构建产物 ==========
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# ========== PyTorch 模型权重（体积大，通常不入库） ==========
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.onnx
+models/
+
+# ========== 训练日志 / TensorBoard ==========
+logs/
+runs/
+events.out.tfevents.*
+*.tfevents.*
+tensorboard/
+
+# ========== 数据集（生成/处理后数据，体积大） ==========
+# 如需将原始数据纳入版本管理，注释掉下面两行即可
+# data/raw/
+# data/processed/
+# *.arrow
+# *.jsonl
+
+# ========== Jupyter Notebook ==========
+.ipynb_checkpoints/
+*.ipynb
+
+# ========== IDE / 编辑器 ==========
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ========== 操作系统 ==========
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ========== 其他 ==========
+*.log
+*.tmp
+*.bak
+*.kv

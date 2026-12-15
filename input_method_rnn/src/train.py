@@ -85,7 +85,7 @@ def train():
         # 保存最优模型
         if avg_loss < best_loss:
             best_loss = avg_loss
-            torch.save(model.state_dict(), config.MODELS_DIR / 'model1.pt')
+            torch.save(model.state_dict(), config.MODELS_DIR / 'model.pt')
             print('模型保存成功！')
 
 
